@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Embed Privacy Router Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1>YouTube Embed Privacy Router</h1>
+
+      <form id="settings-form" class="settings-form">
+        <label class="field checkbox-field">
+          <input id="enabled" type="checkbox">
+          <span>Enable extension</span>
+        </label>
+
+        <label class="field">
+          <span>Mode</span>
+          <select id="mode">
+            <option value="auto-rewrite">Auto rewrite</option>
+            <option value="disabled">Disabled</option>
+          </select>
+        </label>
+
+        <label class="field checkbox-field">
+          <input id="preserve-autoplay" type="checkbox">
+          <span>Preserve autoplay parameter</span>
+        </label>
+
+        <label class="field checkbox-field">
+          <input id="show-console-debug" type="checkbox">
+          <span>Show console debug logs</span>
+        </label>
+
+        <label class="field">
+          <span>Disabled sites</span>
+          <textarea id="disabled-sites" rows="7" spellcheck="false" placeholder="example.com&#10;news.example.com"></textarea>
+        </label>
+
+        <div class="actions">
+          <button type="submit">Save</button>
+          <button id="reset-defaults" type="button" class="secondary">Reset to defaults</button>
+        </div>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
